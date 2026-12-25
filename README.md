@@ -17,6 +17,8 @@ I build dashboards and database applications. My projects follow data from the f
 
 ![Python](https://img.shields.io/badge/Python-275677?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas) ![SQL Server](https://img.shields.io/badge/SQL_Server-9C3141?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle_PL%2FSQL-B63B2F?style=flat-square) ![SSIS](https://img.shields.io/badge/SSIS-325573?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-B34D19?style=flat-square&logo=jupyter&logoColor=white)
 
-![NYC yellow taxi pickups by hour](hourly.svg)
+## Featured dashboard
 
-Start with **[City Pulse](https://github.com/MohamedSayedFarag/nyc-taxi-analytics)** for an interactive dashboard that runs locally without a database.
+[![NYC yellow taxi pickups by hour](hourly.svg)](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)
+
+**[Explore City Pulse live](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)** · [View the analysis](https://github.com/MohamedSayedFarag/nyc-taxi-analytics/blob/main/Project_DA.ipynb)
