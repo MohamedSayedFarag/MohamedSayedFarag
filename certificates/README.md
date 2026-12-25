@@ -26,6 +26,14 @@ Both documents cover the same **170-hour** program.
 
 <a href="almentor-python-data-science.jpg"><img src="almentor-python-data-science.jpg" alt="Python for Data Science Basics certificate" width="380"></a>
 
+## Professional development
+
+### McKinsey.org Forward
+
+Completed 10 Dec 2026 · Online program covering problem-solving, communication, adaptability and digital skills.
+
+<a href="mckinsey-forward.png"><img src="mckinsey-forward.png" alt="McKinsey.org Forward program completion" width="380"></a>
+
 ## Industry experience
 
 ### Attijariwafa Bank Egypt · Internship Program

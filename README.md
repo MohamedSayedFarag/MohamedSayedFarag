@@ -26,6 +26,8 @@ I build dashboards and database applications. My projects follow data from the f
 | [HCIA-AI V4.0 Course](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/huawei-hcia-ai-v4.jpg) | Huawei ICT Academy | May 2026 |
 | [Python for Data Science Basics](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/almentor-python-data-science.jpg) | almentor | Jun 2025 |
 
+**Professional development** · [McKinsey.org Forward](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/mckinsey-forward.png) · 10 Dec 2026
+
 **Industry experience** · [Attijariwafa Bank Egypt internship](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/attijariwafa-internship.jpg) · 1–31 Jul 2026
 
 [Browse the certificate gallery →](https://github.com/MohamedSayedFarag/MohamedSayedFarag/tree/main/certificates)
