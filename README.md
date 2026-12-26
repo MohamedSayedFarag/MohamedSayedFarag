@@ -1,43 +1,45 @@
-# Mohamed Sayed Farag
+![Mohamed Sayed Farag — Data engineering, analytics and automation](profile.svg)
 
-**Data analytics · Data engineering · Database systems**
+I’m a **Data Science student at Helwan National University** in Egypt, graduating in 2028. I build SQL pipelines and interactive dashboards, and I use **n8n** to automate repetitive tasks.
 
-I build dashboards and database applications. My projects follow data from the first import through validation, access control and reporting.
+[LinkedIn](https://www.linkedin.com/in/mohamedsayedfarag/)  ·  [Project repositories](https://github.com/MohamedSayedFarag?tab=repositories)  ·  [Certificate gallery](https://github.com/MohamedSayedFarag/MohamedSayedFarag/tree/main/certificates)
 
-## Selected projects
+## Interactive dashboards
 
-| Project | What to explore | Tools |
-| --- | --- | --- |
-| [City Pulse](https://github.com/MohamedSayedFarag/nyc-taxi-analytics) | Explore 2.79 million NYC yellow taxi trips by hour, fare and distance. | Python · pandas · JavaScript |
-| [Learning analytics pipeline](https://github.com/MohamedSayedFarag/oulad-data-pipeline) | [Open the interactive dashboard](https://mohamedsayedfarag.github.io/oulad-data-pipeline/) to compare outcomes, engagement and retention. | SQL Server · SSIS · Power BI |
-| [Student records security](https://github.com/MohamedSayedFarag/student-records-security) | Compare how five roles access grades, attendance and profile data. | T-SQL · Python · pyodbc |
-| [Library management](https://github.com/MohamedSayedFarag/oracle-library-system) | Follow a loan from checkout to return, including overdue fees and audit records. | Oracle · PL/SQL |
+### Learning analytics · SQL Server, SSIS & Power BI
 
-## Tools I use
+[![Final outcomes for 32,593 Open University module enrollments](learning.svg)](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)
 
-![Python](https://img.shields.io/badge/Python-275677?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas) ![SQL Server](https://img.shields.io/badge/SQL_Server-9C3141?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle_PL%2FSQL-B63B2F?style=flat-square) ![SSIS](https://img.shields.io/badge/SSIS-325573?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-B34D19?style=flat-square&logo=jupyter&logoColor=white)
+How does student retention vary across modules? I built an SSIS pipeline to validate seven source files and separate rejected rows for review. The web dashboard recreates the five Power BI report pages using aggregates calculated directly from the CSVs.
 
-## Certificates & training
+**[Explore the dashboard ↗](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)** · [Inspect the ETL package and schema](https://github.com/MohamedSayedFarag/oulad-data-pipeline)
 
-| Program | Provider | Completed |
-| --- | --- | --- |
-| [AI Agent Developer](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/orange-ai-agent-developer.jpg) · **97%** · 30 hours | Orange Digital Center | Aug 2026 |
-| [AI Diploma](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/instant-ai-diploma.jpg) · [170 hours of training](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/instant-ai-training.jpg) | Instant Software Solutions | 2026 |
-| [HCIA-AI V4.0 Course](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/huawei-hcia-ai-v4.jpg) | Huawei ICT Academy | May 2026 |
-| [Python for Data Science Basics](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/almentor-python-data-science.jpg) | almentor | Jun 2025 |
+### City Pulse · Python, pandas & JavaScript
 
-**Professional development** · [McKinsey.org Forward](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/mckinsey-forward.png) · 10 Dec 2026
+[![NYC taxi pickups by hour in January 2024, peaking at 18:00](hourly.svg)](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)
 
-**Industry experience** · [Attijariwafa Bank Egypt internship](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/attijariwafa-internship.jpg) · 1–31 Jul 2026
+New York’s yellow taxis recorded the most pickups between **6 and 7 PM** in the cleaned January 2024 data. Compare weekdays with weekends, or follow the notebook from 2.96 million raw records to 2.79 million trips after filtering.
 
-[Browse the certificate gallery →](https://github.com/MohamedSayedFarag/MohamedSayedFarag/tree/main/certificates)
+**[Explore City Pulse ↗](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)** · [Read the notebook](https://github.com/MohamedSayedFarag/nyc-taxi-analytics/blob/main/Project_DA.ipynb) · [View source](https://github.com/MohamedSayedFarag/nyc-taxi-analytics)
 
-## Live dashboards
+## Database projects
 
-[![OULAD enrollment outcomes](learning.svg)](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)
+- **[Library management](https://github.com/MohamedSayedFarag/oracle-library-system)** · Oracle & PL/SQL  
+  Trace a book loan from checkout to return and see how the system calculates overdue fees and records each transaction.
+- **[Student records security](https://github.com/MohamedSayedFarag/student-records-security)** · T-SQL, Python & pyodbc  
+  Compare what five user roles can see and change across grades, attendance and student profiles.
 
-**[Explore Learning Analytics live](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)** · Web adaptation of my five-page Power BI report
+## Experience & training
 
-[![NYC yellow taxi pickups by hour](hourly.svg)](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)
+**[AI summer intern · Attijariwafa Bank Egypt](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/attijariwafa-internship.jpg)** · July 2026  
+I worked on data analysis tasks with the AI team and studied how banks use machine learning and generative AI.
 
-**[Explore City Pulse live](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)** · [View the analysis](https://github.com/MohamedSayedFarag/nyc-taxi-analytics/blob/main/Project_DA.ipynb)
+- [AI Agent Developer](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/orange-ai-agent-developer.jpg) · Orange Digital Center · 30 hours · **97%**
+- [AI Diploma](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/instant-ai-diploma.jpg) · Instant Software Solutions · [170 hours of training](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/instant-ai-training.jpg)
+- [HCIA-AI V4.0 course](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/huawei-hcia-ai-v4.jpg) · Huawei ICT Academy
+- [Python for Data Science Basics](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/almentor-python-data-science.jpg) · almentor
+- [Forward](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/mckinsey-forward.png) · McKinsey.org
+
+## Currently exploring
+
+**[Sawt](https://github.com/MohamedSayedFarag/sawt-accessibility)** is an early-stage accessibility project exploring voice controls for people with limited hand mobility.
