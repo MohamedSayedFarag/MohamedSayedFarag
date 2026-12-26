@@ -1,33 +1,49 @@
-![Mohamed Sayed Farag — Data engineering, analytics and automation](profile.svg)
+<h2 align="center">AI Engineer · Data Scientist · Data Analyst</h2>
 
-I’m a **Data Science student** in Egypt, expecting to graduate in 2028. I build SQL pipelines and interactive dashboards, and I use **n8n** to automate repetitive tasks.
+<p align="center">
+  I train computer vision models, analyze real-world datasets and automate workflows with n8n.<br>
+  Data Science student in Egypt · Class of 2028
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/mohamedsayedfarag/)  ·  [Project repositories](https://github.com/MohamedSayedFarag?tab=repositories)  ·  [Certificate gallery](https://github.com/MohamedSayedFarag/MohamedSayedFarag/tree/main/certificates)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamedsayedfarag/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/MohamedSayedFarag?tab=repositories">Projects</a> &nbsp; · &nbsp;
+  <a href="https://github.com/MohamedSayedFarag/MohamedSayedFarag/tree/main/certificates">Certificates</a>
+</p>
 
-## Interactive dashboards
+## Tools I use
 
-### Learning analytics · SQL Server, SSIS & Power BI
+| Area | Tools & technologies |
+| :--- | :--- |
+| **AI & computer vision** | `TensorFlow` `Keras` `OpenCV` `FastAPI` |
+| **Data science & ML** | `Python` `pandas` `NumPy` `SciPy` `scikit-learn` `XGBoost` |
+| **Data analysis & BI** | `Power BI` `Excel` `Matplotlib` `Seaborn` `Plotly` |
+| **Databases & ETL** | `SQL Server` `T-SQL` `Oracle` `PL/SQL` `SSIS` |
+| **Workflow automation** | `n8n` `Python scripting` |
+| **Development** | `Git` `GitHub` `Jupyter Notebook` `Google Colab` |
 
-[![Final outcomes for 32,593 Open University module enrollments](learning.svg)](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)
+## Selected projects
 
-How does student retention vary across modules? I built an SSIS pipeline to validate seven source files and separate rejected rows for review. The web dashboard recreates the five Power BI report pages using aggregates calculated directly from the CSVs.
+### [Facial expression recognition](https://github.com/MohamedSayedFarag/AI-project/blob/main/FER2013_Cover_Sheet_V2.ipynb)
+I trained image classifiers on FER2013 to distinguish seven facial expressions. The notebook covers image preprocessing, model training and evaluation.
 
-**[Explore the dashboard ↗](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)** · [Inspect the ETL package and schema](https://github.com/MohamedSayedFarag/oulad-data-pipeline)
+**Computer vision** · TensorFlow · Keras · OpenCV
 
-### City Pulse · Python, pandas & JavaScript
+### [City Pulse](https://github.com/MohamedSayedFarag/nyc-taxi-analytics) · [Live dashboard ↗](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)
+I analyzed **2.79 million NYC taxi trips** from January 2024. Pickups peaked between 6 and 7 PM. The dashboard lets you compare weekday and weekend patterns by hour.
 
-[![NYC taxi pickups by hour in January 2024, peaking at 18:00](hourly.svg)](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)
+**Data analysis** · Python · pandas · JavaScript
 
-New York’s yellow taxis recorded the most pickups between **6 and 7 PM** in the cleaned January 2024 data. Compare weekdays with weekends, or follow the notebook from 2.96 million raw records to 2.79 million trips after filtering.
+### [Learning analytics](https://github.com/MohamedSayedFarag/oulad-data-pipeline) · [Live dashboard ↗](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)
+I built an ETL pipeline for seven Open University datasets. Explore student engagement, outcomes and retention across **32,593 enrollments**.
 
-**[Explore City Pulse ↗](https://mohamedsayedfarag.github.io/nyc-taxi-analytics/)** · [Read the notebook](https://github.com/MohamedSayedFarag/nyc-taxi-analytics/blob/main/Project_DA.ipynb) · [View source](https://github.com/MohamedSayedFarag/nyc-taxi-analytics)
+**Business intelligence** · SQL Server · SSIS · Power BI
 
-## Database projects
+### More work
 
-- **[Library management](https://github.com/MohamedSayedFarag/oracle-library-system)** · Oracle & PL/SQL  
-  Trace a book loan from checkout to return and see how the system calculates overdue fees and records each transaction.
-- **[Student records security](https://github.com/MohamedSayedFarag/student-records-security)** · T-SQL, Python & pyodbc  
-  Compare what five user roles can see and change across grades, attendance and student profiles.
+- [Oracle library system](https://github.com/MohamedSayedFarag/oracle-library-system) — Loan validation, overdue fees and audit triggers in PL/SQL.
+- [Student records security](https://github.com/MohamedSayedFarag/student-records-security) — Role-based access for five user roles using T-SQL and Python.
+- [Sawt](https://github.com/MohamedSayedFarag/sawt-accessibility) — An early-stage voice accessibility project for people with limited hand mobility.
 
 ## Experience & training
 
@@ -39,7 +55,3 @@ I worked on data analysis tasks with the AI team and studied how banks use machi
 - [HCIA-AI V4.0 course](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/huawei-hcia-ai-v4.jpg) · Huawei ICT Academy
 - [Python for Data Science Basics](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/almentor-python-data-science.jpg) · almentor
 - [Forward](https://github.com/MohamedSayedFarag/MohamedSayedFarag/blob/main/certificates/mckinsey-forward.png) · McKinsey.org
-
-## Currently exploring
-
-**[Sawt](https://github.com/MohamedSayedFarag/sawt-accessibility)** is an early-stage accessibility project exploring voice controls for people with limited hand mobility.
