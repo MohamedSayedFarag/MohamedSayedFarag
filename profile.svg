@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 236" width="1120" height="236" role="img" aria-labelledby="title">
+<title id="title">Mohamed Sayed Farag — Data engineering, analytics and automation</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#09182c"/><stop offset="1" stop-color="#123854"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#488efe" stop-opacity="0"/><stop offset=".45" stop-color="#568eff"/><stop offset="1" stop-color="#53f4d1"/></linearGradient>
+</defs>
+<rect width="1120" height="236" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.65">
+<path d="M555 152 C710 162 735 -140 874 91 S1060 -30 1140 43"/>
+<path d="M555 154 C710 157 735 -127 874 94 S1060 -22 1140 47"/>
+<path d="M555 156 C710 152 735 -114 874 97 S1060 -14 1140 51"/>
+<path d="M555 158 C710 147 735 -101 874 100 S1060 -6 1140 55"/>
+<path d="M555 160 C710 142 735 -88 874 103 S1060 2 1140 59"/>
+<path d="M555 162 C710 137 735 -75 874 106 S1060 10 1140 63"/>
+<path d="M555 164 C710 132 735 -62 874 109 S1060 18 1140 67"/>
+<path d="M555 166 C710 127 735 -49 874 112 S1060 26 1140 71"/>
+<path d="M555 168 C710 122 735 -36 874 115 S1060 34 1140 75"/>
+<path d="M555 170 C710 117 735 -23 874 118 S1060 42 1140 79"/>
+<path d="M555 172 C710 112 735 -10 874 121 S1060 50 1140 83"/>
+<path d="M555 174 C710 107 735 3 874 124 S1060 58 1140 87"/>
+<path d="M555 176 C710 102 735 16 874 127 S1060 66 1140 91"/>
+<path d="M555 178 C710 97 735 29 874 130 S1060 74 1140 95"/>
+<path d="M555 180 C710 92 735 42 874 133 S1060 82 1140 99"/>
+<path d="M555 182 C710 87 735 55 874 136 S1060 90 1140 103"/>
+<path d="M555 184 C710 82 735 68 874 139 S1060 98 1140 107"/>
+<path d="M555 186 C710 77 735 81 874 142 S1060 106 1140 111"/>
+<path d="M555 188 C710 72 735 94 874 145 S1060 114 1140 115"/>
+<path d="M555 190 C710 67 735 107 874 148 S1060 122 1140 119"/>
+<path d="M555 192 C710 62 735 120 874 151 S1060 130 1140 123"/>
+<path d="M555 194 C710 57 735 133 874 154 S1060 138 1140 127"/>
+<path d="M555 196 C710 52 735 146 874 157 S1060 146 1140 131"/>
+<path d="M555 198 C710 47 735 159 874 160 S1060 154 1140 135"/>
+<path d="M555 200 C710 42 735 172 874 163 S1060 162 1140 139"/>
+<path d="M555 202 C710 37 735 185 874 166 S1060 170 1140 143"/>
+<path d="M555 204 C710 32 735 198 874 169 S1060 178 1140 147"/>
+<path d="M555 206 C710 27 735 211 874 172 S1060 186 1140 151"/>
+<path d="M555 208 C710 22 735 224 874 175 S1060 194 1140 155"/>
+<path d="M555 210 C710 17 735 237 874 178 S1060 202 1140 159"/>
+<path d="M555 212 C710 12 735 250 874 181 S1060 210 1140 163"/>
+<path d="M555 214 C710 7 735 263 874 184 S1060 218 1140 167"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="48" y="51" width="28" height="4" fill="#64eed1"/>
+<text x="90" y="60" font-size="18" letter-spacing="3" font-weight="600" fill="#64eed1">DATA SCIENCE</text>
+<text x="45" y="132" font-size="56" font-weight="700" letter-spacing="-1.6" fill="#f6faff">Mohamed Sayed Farag</text>
+<text x="48" y="183" font-size="26" fill="#c2d9ed">Data engineering  ·  Analytics  ·  Automation</text>
+</g>
+</svg>
