@@ -1,6 +1,6 @@
 ![Mohamed Sayed Farag — Data engineering, analytics and automation](profile.svg)
 
-I’m a **Data Science student at Helwan National University** in Egypt, graduating in 2028. I build SQL pipelines and interactive dashboards, and I use **n8n** to automate repetitive tasks.
+I’m a **Data Science student** in Egypt, expecting to graduate in 2028. I build SQL pipelines and interactive dashboards, and I use **n8n** to automate repetitive tasks.
 
 [LinkedIn](https://www.linkedin.com/in/mohamedsayedfarag/)  ·  [Project repositories](https://github.com/MohamedSayedFarag?tab=repositories)  ·  [Certificate gallery](https://github.com/MohamedSayedFarag/MohamedSayedFarag/tree/main/certificates)
 
